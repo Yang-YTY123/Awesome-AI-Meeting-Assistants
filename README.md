@@ -166,6 +166,11 @@ Explore verified, open-source meeting assistants, local transcription engines, a
   - **BYOK System**: Pluggable strategies for Ollama, OpenAI, Anthropic, and Gemini.
 
 - ### 16. **[ai-meeting-saas (vivekkushalch/ai-meeting-saas)](https://github.com/vivekkushalch/ai-meeting-saas)** [![Stars](https://img.shields.io/github/stars/vivekkushalch/ai-meeting-saas?style=social&color=white)](https://github.com/vivekkushalch/ai-meeting-saas/stargazers)
+- ### 20. **[ASR Transcriber (Yang-YTY123/asr-transcriber)](https://github.com/Yang-YTY123/asr-transcriber)** [![Stars](https://img.shields.io/github/stars/Yang-YTY123/asr-transcriber?style=flat-square)](https://github.com/Yang-YTY123/asr-transcriber/stargazers)
+  **Offline Windows desktop transcription for meeting recordings and interview videos.**
+  - **Drag-and-drop**: audio/video in, text and SRT out; no command line or manual Python setup.
+  - **Two engines**: Qwen3-ASR 1.7B by default, faster-whisper large-v3-turbo / large-v3.
+  - **Bilingual UI**: Chinese and English, switchable at runtime; MIT licensed.
   **Self-Hosted Full-Stack Meeting Transcription & Summarization Microservices.**
   - **Modern Stack**: Next.js 16 frontend, FastAPI gateway, and Python Celery distributed worker queue.
   - **Storage Isolation**: Presigned direct uploads to MinIO with HMAC-SHA256 signature verification.
